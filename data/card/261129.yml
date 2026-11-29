@@ -1,0 +1,145 @@
+about:
+  description: "A native Rust engine for the Strudel pattern language"
+  license: AGPL-3.0
+  homepage: https://rustel.cc
+  head: c7dc46b
+  archived: false
+  latestVersion: "v0.1.10"
+  latestRelease: "v0.1.10"
+  latestPrerelease: ""
+  collectedAt: 2026-11-29T08:23:57Z
+timeline:
+  created: 2026-09-17
+  lastCommit: 2026-11-29
+  lastVersion: 2026-11-28
+  lastRelease: 2026-11-28
+  lastPrerelease: 
+popularity:
+  star: 162
+  watcher: 2
+  fork: 15
+  release: 10
+  contributor: 6
+  pullRequest: 318
+  issue: 42
+language:
+  Rust: 30580490
+  PowerShell: 23930
+  Shell: 17915
+  Python: 2114
+  Csound: 2063
+  Vim Script: 601
+totalBytes: 30627113
+recent:
+  last30d:
+    since: 2026-10-30
+    release: 3
+    mergedPR: 170
+    openPR: 1
+    closedIssue: 17
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-09-30
+    release: 10
+    mergedPR: 303
+    openPR: 1
+    closedIssue: 40
+    openIssue: 2
+    commit: 0
+  last90d:
+    since: 2026-08-31
+    release: 10
+    mergedPR: 303
+    openPR: 1
+    closedIssue: 40
+    openIssue: 2
+    commit: 0
+  last180d:
+    since: 2026-06-02
+    release: 10
+    mergedPR: 303
+    openPR: 1
+    closedIssue: 40
+    openIssue: 2
+    commit: 0
+  last360d:
+    since: 2025-12-04
+    release: 10
+    mergedPR: 303
+    openPR: 1
+    closedIssue: 40
+    openIssue: 2
+    commit: 0
+  last720d:
+    since: 2024-12-09
+    release: 10
+    mergedPR: 303
+    openPR: 1
+    closedIssue: 40
+    openIssue: 2
+    commit: 308
+total:
+  release: 10
+  mergedPR: 304
+  openPR: 1
+  closedIssue: 40
+  openIssue: 2
+  commit: 308
+---
+path: /home/runner/.x-repo/github.com/tzfm/rustel
+collectedAt: 2026-11-29T08:24:04Z
+loc:
+  Rust:
+    code: 644215
+    comments: 30897
+    blanks: 37790
+    files: 843
+  Json:
+    code: 10560
+    comments: 0
+    blanks: 0
+    files: 33
+  Toml:
+    code: 829
+    comments: 288
+    blanks: 125
+    files: 30
+  PowerShell:
+    code: 560
+    comments: 22
+    blanks: 53
+    files: 2
+  Bash:
+    code: 443
+    comments: 35
+    blanks: 40
+    files: 2
+  Python:
+    code: 52
+    comments: 1
+    blanks: 10
+    files: 1
+  Svg:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 6935
+    blanks: 1607
+    files: 35
+  Text:
+    code: 0
+    comments: 2165
+    blanks: 114
+    files: 9
+total:
+  code: 656866
+  comments: 96156
+  blanks: 42445
+  files: 957
+---
+
+---
