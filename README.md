@@ -14,11 +14,11 @@ x install rustel
 
 ## Code insight
 
-Total: **656,671** lines of code across **910** files in the top 5 languages.
+Total: **660,528** lines of code across **912** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 644,215 | 30,897 | 37,790 | 843 |
+| Rust | 648,072 | 30,953 | 38,005 | 845 |
 | Json | 10,560 | 0 | 0 | 33 |
 | Toml | 829 | 288 | 125 | 30 |
 | PowerShell | 560 | 22 | 53 | 2 |
@@ -32,57 +32,57 @@ Total: **656,671** lines of code across **910** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.10` (2026-11-28)
+- **Latest**: `v0.1.11` (2026-11-30)
 - **Last commit**: 2026-11-29
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 162 · **Forks**: 15 · **Open issues**: 42 · **Contributors**: 6
+- **Stars**: 163 · **Forks**: 15 · **Open issues**: 45 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 304 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 2 · **Commits**: 308
+- **Releases**: 11 · **Merged PRs**: 310 · **Open PRs**: 1 · **Closed issues**: 42 · **Open issues**: 3 · **Commits**: 314
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 170 | 1 | 17 | 0 | 0 |
-| last60d | 2026-09-30 | 10 | 303 | 1 | 40 | 2 | 0 |
-| 90d | 2026-08-31 | 10 | 303 | 1 | 40 | 2 | 0 |
-| last180d | 2026-06-02 | 10 | 303 | 1 | 40 | 2 | 0 |
-| 360d | 2025-12-04 | 10 | 303 | 1 | 40 | 2 | 0 |
-| last720d | 2024-12-09 | 10 | 303 | 1 | 40 | 2 | 308 |
+| 30d | 2026-10-31 | 4 | 175 | 1 | 19 | 1 | 176 |
+| last60d | 2026-10-01 | 11 | 309 | 1 | 42 | 3 | 314 |
+| 90d | 2026-09-01 | 11 | 309 | 1 | 42 | 3 | 314 |
+| last180d | 2026-06-03 | 11 | 309 | 1 | 42 | 3 | 314 |
+| 360d | 2025-12-05 | 11 | 309 | 1 | 42 | 3 | 314 |
+| last720d | 2024-12-10 | 11 | 309 | 1 | 42 | 3 | 314 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [install](https://github.com/tzfm/rustel/releases/download/v0.1.10/install) | 4.9 KiB | `other` |
-| [install.ps1](https://github.com/tzfm/rustel/releases/download/v0.1.10/install.ps1) | 11.6 KiB | `other` |
-| [install.ps1.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/install.ps1.sha256) | 65 B | `other` |
-| [install.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/install.sha256) | 65 B | `other` |
-| [installers.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/installers.sigstore.json) | 10.6 KiB | `other` |
-| [rustelup](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustelup) | 12.6 KiB | `other` |
-| [rustelup.ps1](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustelup.ps1) | 11.8 KiB | `other` |
-| [rustelup.ps1.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustelup.ps1.sha256) | 65 B | `other` |
-| [rustelup.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustelup.sha256) | 65 B | `other` |
-| [rustel_v0.1.10_darwin_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_amd64.tar.gz) | 20.1 MiB | `native/darwin/x64` |
-| [rustel_v0.1.10_darwin_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
-| [rustel_v0.1.10_darwin_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_amd64.tar.gz.sigstore.json) | 10.2 KiB | `native/darwin/x64` |
-| [rustel_v0.1.10_darwin_arm64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_arm64.tar.gz) | 17.9 MiB | `native/darwin/arm64` |
-| [rustel_v0.1.10_darwin_arm64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
-| [rustel_v0.1.10_darwin_arm64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_darwin_arm64.tar.gz.sigstore.json) | 10.2 KiB | `native/darwin/arm64` |
-| [rustel_v0.1.10_linux_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_amd64.tar.gz) | 22.4 MiB | `native/linux/x64` |
-| [rustel_v0.1.10_linux_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
-| [rustel_v0.1.10_linux_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_amd64.tar.gz.sigstore.json) | 10.2 KiB | `native/linux/x64` |
-| [rustel_v0.1.10_linux_arm64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_arm64.tar.gz) | 21.1 MiB | `native/linux/arm64` |
-| [rustel_v0.1.10_linux_arm64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
-| [rustel_v0.1.10_linux_arm64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_linux_arm64.tar.gz.sigstore.json) | 10.3 KiB | `native/linux/arm64` |
-| [rustel_v0.1.10_win32_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_win32_amd64.tar.gz) | 21.8 MiB | `native/win/x64` |
-| [rustel_v0.1.10_win32_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_win32_amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
-| [rustel_v0.1.10_win32_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.10/rustel_v0.1.10_win32_amd64.tar.gz.sigstore.json) | 10.3 KiB | `native/win/x64` |
+| [install](https://github.com/tzfm/rustel/releases/download/v0.1.11/install) | 4.9 KiB | `other` |
+| [install.ps1](https://github.com/tzfm/rustel/releases/download/v0.1.11/install.ps1) | 11.6 KiB | `other` |
+| [install.ps1.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/install.ps1.sha256) | 65 B | `other` |
+| [install.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/install.sha256) | 65 B | `other` |
+| [installers.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/installers.sigstore.json) | 10.6 KiB | `other` |
+| [rustelup](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustelup) | 12.6 KiB | `other` |
+| [rustelup.ps1](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustelup.ps1) | 11.8 KiB | `other` |
+| [rustelup.ps1.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustelup.ps1.sha256) | 65 B | `other` |
+| [rustelup.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustelup.sha256) | 65 B | `other` |
+| [rustel_v0.1.11_darwin_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_amd64.tar.gz) | 20.2 MiB | `native/darwin/x64` |
+| [rustel_v0.1.11_darwin_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_amd64.tar.gz.sha256) | 65 B | `native/darwin/x64` |
+| [rustel_v0.1.11_darwin_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_amd64.tar.gz.sigstore.json) | 10.1 KiB | `native/darwin/x64` |
+| [rustel_v0.1.11_darwin_arm64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_arm64.tar.gz) | 18.0 MiB | `native/darwin/arm64` |
+| [rustel_v0.1.11_darwin_arm64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_arm64.tar.gz.sha256) | 65 B | `native/darwin/arm64` |
+| [rustel_v0.1.11_darwin_arm64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_darwin_arm64.tar.gz.sigstore.json) | 10.1 KiB | `native/darwin/arm64` |
+| [rustel_v0.1.11_linux_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_amd64.tar.gz) | 22.5 MiB | `native/linux/x64` |
+| [rustel_v0.1.11_linux_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_amd64.tar.gz.sha256) | 65 B | `native/linux/x64` |
+| [rustel_v0.1.11_linux_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_amd64.tar.gz.sigstore.json) | 10.1 KiB | `native/linux/x64` |
+| [rustel_v0.1.11_linux_arm64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_arm64.tar.gz) | 21.2 MiB | `native/linux/arm64` |
+| [rustel_v0.1.11_linux_arm64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_arm64.tar.gz.sha256) | 65 B | `native/linux/arm64` |
+| [rustel_v0.1.11_linux_arm64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_linux_arm64.tar.gz.sigstore.json) | 10.2 KiB | `native/linux/arm64` |
+| [rustel_v0.1.11_win32_amd64.tar.gz](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_win32_amd64.tar.gz) | 21.9 MiB | `native/win/x64` |
+| [rustel_v0.1.11_win32_amd64.tar.gz.sha256](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_win32_amd64.tar.gz.sha256) | 65 B | `native/win/x64` |
+| [rustel_v0.1.11_win32_amd64.tar.gz.sigstore.json](https://github.com/tzfm/rustel/releases/download/v0.1.11/rustel_v0.1.11_win32_amd64.tar.gz.sigstore.json) | 10.2 KiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:24:14Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:59:21Z._
