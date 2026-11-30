@@ -2,99 +2,99 @@ about:
   description: "A native Rust engine for the Strudel pattern language"
   license: AGPL-3.0
   homepage: https://rustel.cc
-  head: c7dc46b
+  head: 4afef7a
   archived: false
-  latestVersion: "v0.1.10"
-  latestRelease: "v0.1.10"
+  latestVersion: "v0.1.11"
+  latestRelease: "v0.1.11"
   latestPrerelease: ""
-  collectedAt: 2026-11-29T08:23:57Z
+  collectedAt: 2026-11-30T10:59:07Z
 timeline:
   created: 2026-09-17
   lastCommit: 2026-11-29
-  lastVersion: 2026-11-28
-  lastRelease: 2026-11-28
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
   lastPrerelease: 
 popularity:
-  star: 162
+  star: 163
   watcher: 2
   fork: 15
-  release: 10
+  release: 11
   contributor: 6
-  pullRequest: 318
-  issue: 42
+  pullRequest: 324
+  issue: 45
 language:
-  Rust: 30580490
+  Rust: 30742202
   PowerShell: 23930
   Shell: 17915
   Python: 2114
   Csound: 2063
   Vim Script: 601
-totalBytes: 30627113
+totalBytes: 30788825
 recent:
   last30d:
-    since: 2026-10-30
-    release: 3
-    mergedPR: 170
+    since: 2026-10-31
+    release: 4
+    mergedPR: 175
     openPR: 1
-    closedIssue: 17
-    openIssue: 0
-    commit: 0
+    closedIssue: 19
+    openIssue: 1
+    commit: 176
   last60d:
-    since: 2026-09-30
-    release: 10
-    mergedPR: 303
+    since: 2026-10-01
+    release: 11
+    mergedPR: 309
     openPR: 1
-    closedIssue: 40
-    openIssue: 2
-    commit: 0
+    closedIssue: 42
+    openIssue: 3
+    commit: 314
   last90d:
-    since: 2026-08-31
-    release: 10
-    mergedPR: 303
+    since: 2026-09-01
+    release: 11
+    mergedPR: 309
     openPR: 1
-    closedIssue: 40
-    openIssue: 2
-    commit: 0
+    closedIssue: 42
+    openIssue: 3
+    commit: 314
   last180d:
-    since: 2026-06-02
-    release: 10
-    mergedPR: 303
+    since: 2026-06-03
+    release: 11
+    mergedPR: 309
     openPR: 1
-    closedIssue: 40
-    openIssue: 2
-    commit: 0
+    closedIssue: 42
+    openIssue: 3
+    commit: 314
   last360d:
-    since: 2025-12-04
-    release: 10
-    mergedPR: 303
+    since: 2025-12-05
+    release: 11
+    mergedPR: 309
     openPR: 1
-    closedIssue: 40
-    openIssue: 2
-    commit: 0
+    closedIssue: 42
+    openIssue: 3
+    commit: 314
   last720d:
-    since: 2024-12-09
-    release: 10
-    mergedPR: 303
+    since: 2024-12-10
+    release: 11
+    mergedPR: 309
     openPR: 1
-    closedIssue: 40
-    openIssue: 2
-    commit: 308
+    closedIssue: 42
+    openIssue: 3
+    commit: 314
 total:
-  release: 10
-  mergedPR: 304
+  release: 11
+  mergedPR: 310
   openPR: 1
-  closedIssue: 40
-  openIssue: 2
-  commit: 308
+  closedIssue: 42
+  openIssue: 3
+  commit: 314
 ---
 path: /home/runner/.x-repo/github.com/tzfm/rustel
-collectedAt: 2026-11-29T08:24:04Z
+collectedAt: 2026-11-30T10:59:13Z
 loc:
   Rust:
-    code: 644215
-    comments: 30897
-    blanks: 37790
-    files: 843
+    code: 648072
+    comments: 30953
+    blanks: 38005
+    files: 845
   Json:
     code: 10560
     comments: 0
@@ -127,8 +127,8 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 6935
-    blanks: 1607
+    comments: 6944
+    blanks: 1609
     files: 35
   Text:
     code: 0
@@ -136,11 +136,11 @@ loc:
     blanks: 114
     files: 9
 total:
-  code: 656866
-  comments: 96156
-  blanks: 42445
-  files: 957
+  code: 660723
+  comments: 96353
+  blanks: 42666
+  files: 959
 ---
 
 ---
-{"id":461286710,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUfQ3Us4bfq02","tag_name":"v0.1.10","target_commitish":"main","name":null,"draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-28T03:28:24Z","updated_at":"2026-11-28T04:02:49Z","published_at":"2026-11-28T04:02:49Z","assets":[{"id":803144363,"node_id":"RA_kwDOUfQ3Us4v3wKr","name":"install","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":5028,"digest":"sha256:a0bcea8a8b60409fe9053343034ad3e326a76d6cbf99edd42c892e1d3f903078","download_count":1,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144360,"node_id":"RA_kwDOUfQ3Us4v3wKo","name":"install.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-powershell","state":"uploaded","size":11896,"digest":"sha256:37bc93648285223064684be8021c20c9b313cd6b25039c39121a0f6a6702396f","download_count":1,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144371,"node_id":"RA_kwDOUfQ3Us4v3wKz","name":"install.ps1.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:3478342c17a204f9a1f49f944952ce8a9bf9aff86a95a9edc97810fb913bf4a6","download_count":1,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144349,"node_id":"RA_kwDOUfQ3Us4v3wKd","name":"install.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:78696c97feda20fb71934370028a0071bd8ee8eb9a74290b9d444d83af165f29","download_count":1,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144366,"node_id":"RA_kwDOUfQ3Us4v3wKu","name":"installers.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10856,"digest":"sha256:e3223264c29f373ea2d9ecd347762d368ecd3f9abe127100dc22e8898fba27c0","download_count":3,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144583,"node_id":"RA_kwDOUfQ3Us4v3wOH","name":"rustelup","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":12887,"digest":"sha256:d92ba71c7e019aa9bf7d12f828e09ebc630a041fd95cac7499895aa38c9f2876","download_count":4,"created_at":"2026-11-28T04:02:15Z","updated_at":"2026-11-28T04:02:15Z"},{"id":803144614,"node_id":"RA_kwDOUfQ3Us4v3wOm","name":"rustelup.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-powershell","state":"uploaded","size":12034,"digest":"sha256:d1404697b45c2c207a1f1bcb98f8c0e9a23171fec10bbc81d779cef10f0d3e73","download_count":2,"created_at":"2026-11-28T04:02:15Z","updated_at":"2026-11-28T04:02:16Z"},{"id":803144615,"node_id":"RA_kwDOUfQ3Us4v3wOn","name":"rustelup.ps1.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:e8ce128ed3ffb2cb254a73e81f0e30629c7d93aa3796d302ce2b922741bea692","download_count":2,"created_at":"2026-11-28T04:02:15Z","updated_at":"2026-11-28T04:02:16Z"},{"id":803144621,"node_id":"RA_kwDOUfQ3Us4v3wOt","name":"rustelup.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:1f344cb28b5a6278e7f7a3b23efad94f979f240103f89209756929a55c4123c1","download_count":5,"created_at":"2026-11-28T04:02:16Z","updated_at":"2026-11-28T04:02:16Z"},{"id":803144416,"node_id":"RA_kwDOUfQ3Us4v3wLg","name":"rustel_v0.1.10_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":21053954,"digest":"sha256:4201e3a16acf5966ce3925b7a3752df4775aa2b566d372f6e92230f0270c4043","download_count":4,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144420,"node_id":"RA_kwDOUfQ3Us4v3wLk","name":"rustel_v0.1.10_darwin_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:690e47a1346444401118bb093953abfb2459afd89d2ced90b3eab340567d329e","download_count":3,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144423,"node_id":"RA_kwDOUfQ3Us4v3wLn","name":"rustel_v0.1.10_darwin_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10405,"digest":"sha256:f7870fdf5fd0c5ccc8fd693d26a02536444f13bb3316d9c2ed9ba0f44766d643","download_count":3,"created_at":"2026-11-28T04:02:12Z","updated_at":"2026-11-28T04:02:12Z"},{"id":803144447,"node_id":"RA_kwDOUfQ3Us4v3wL_","name":"rustel_v0.1.10_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18793948,"digest":"sha256:728dad5597f0ce203a246f8e784f1c75dc3de7dad6215fa492b8a65bc044656d","download_count":10,"created_at":"2026-11-28T04:02:13Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144453,"node_id":"RA_kwDOUfQ3Us4v3wMF","name":"rustel_v0.1.10_darwin_arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:98d3045a6914e6a280d593142aa645dcb8a18704e4fa42ff81a1077de067ffc9","download_count":3,"created_at":"2026-11-28T04:02:13Z","updated_at":"2026-11-28T04:02:13Z"},{"id":803144462,"node_id":"RA_kwDOUfQ3Us4v3wMO","name":"rustel_v0.1.10_darwin_arm64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10452,"digest":"sha256:4393eb241f0dbc22d211884421276e29dea5a0511d95e34f7aa7eef92bbf049e","download_count":3,"created_at":"2026-11-28T04:02:13Z","updated_at":"2026-11-28T04:02:13Z"},{"id":803144466,"node_id":"RA_kwDOUfQ3Us4v3wMS","name":"rustel_v0.1.10_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23442387,"digest":"sha256:928ab521ad860e50a24d171a8dac896c0f5eb52b47f141d2fbb11431944cbcd7","download_count":7,"created_at":"2026-11-28T04:02:13Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144492,"node_id":"RA_kwDOUfQ3Us4v3wMs","name":"rustel_v0.1.10_linux_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:46cf68f7dcb74f2829759ea7d729b07ab28ef0401ec7409f66f59cda673012b1","download_count":3,"created_at":"2026-11-28T04:02:13Z","updated_at":"2026-11-28T04:02:13Z"},{"id":803144515,"node_id":"RA_kwDOUfQ3Us4v3wND","name":"rustel_v0.1.10_linux_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10460,"digest":"sha256:81275ee4a162c0ad01beaa3fbcfd8e7d36f052ea3522331941e18450a0846a92","download_count":2,"created_at":"2026-11-28T04:02:14Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144519,"node_id":"RA_kwDOUfQ3Us4v3wNH","name":"rustel_v0.1.10_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22073376,"digest":"sha256:7d4f67be5d23dbcce9af70eb6ef2f834028d271e0d28e566d0a28951bdd46558","download_count":13,"created_at":"2026-11-28T04:02:14Z","updated_at":"2026-11-28T04:02:15Z"},{"id":803144549,"node_id":"RA_kwDOUfQ3Us4v3wNl","name":"rustel_v0.1.10_linux_arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:ef471d6e4a238f115494e74f08f46e7b6383ba474c32e4f474f59e3bdf481794","download_count":4,"created_at":"2026-11-28T04:02:14Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144550,"node_id":"RA_kwDOUfQ3Us4v3wNm","name":"rustel_v0.1.10_linux_arm64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10507,"digest":"sha256:91dd24b179fc83f25af7f979dd05102b36ca3f08c3a8a98cd14c8468661924b1","download_count":3,"created_at":"2026-11-28T04:02:14Z","updated_at":"2026-11-28T04:02:14Z"},{"id":803144558,"node_id":"RA_kwDOUfQ3Us4v3wNu","name":"rustel_v0.1.10_win32_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22869614,"digest":"sha256:83617a199eedba73b78fe8146b9e117cef4239220a25cd470e9070a42c3b0a27","download_count":4,"created_at":"2026-11-28T04:02:14Z","updated_at":"2026-11-28T04:02:16Z"},{"id":803144582,"node_id":"RA_kwDOUfQ3Us4v3wOG","name":"rustel_v0.1.10_win32_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:b24bd104a315a2f586e88b93745b53eb53311962f84e5af4f784d9c39b8d37d4","download_count":2,"created_at":"2026-11-28T04:02:15Z","updated_at":"2026-11-28T04:02:15Z"},{"id":803144586,"node_id":"RA_kwDOUfQ3Us4v3wOK","name":"rustel_v0.1.10_win32_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10547,"digest":"sha256:0a830e05607c4bac50e82da1151ee2180be66e3e7e7718b5044d970222a15593","download_count":3,"created_at":"2026-11-28T04:02:15Z","updated_at":"2026-11-28T04:02:15Z"}],"body":"## v0.1.10\n\n- Faster score evaluation, live edits, and pattern querying with lower memory use. `rustel bench` reports engine tier, CPU time, allocations, and memory.\n- VST3 plugins support MIDI CCs and expression in `.vsti()` (`modwheel`, `aftertouch`, `pitchbend`, `cc`) and continuous `.lfo()`, `.env()`, and `.bmod()` modulation on `.vst()` and `.vsti()`.\n- Sample browser APIs for editors: `rustel samples list` (`--json`), `rustel samples audition`, and `ui_control` audition commands.\n- Broader Strudel compatibility: global operator forms, `_name` methods, one-time logged stand-ins for unsupported names, offline cache for `await import(...)`, and automatic Studio prebake updates.\n- Fixed: roll and spiral visuals follow `clip`, `legato`, and `duration`, and scores over 4,096 tokens keep visuals and controls active.\n\n"}
+{"id":462782742,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUfQ3Us4blYEW","tag_name":"v0.1.11","target_commitish":"main","name":null,"draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T00:09:08Z","updated_at":"2026-11-30T00:35:57Z","published_at":"2026-11-30T00:35:57Z","assets":[{"id":810469224,"node_id":"RA_kwDOUfQ3Us4wTsdo","name":"install","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":5028,"digest":"sha256:a0bcea8a8b60409fe9053343034ad3e326a76d6cbf99edd42c892e1d3f903078","download_count":1,"created_at":"2026-11-30T00:35:23Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469228,"node_id":"RA_kwDOUfQ3Us4wTsds","name":"install.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-powershell","state":"uploaded","size":11896,"digest":"sha256:37bc93648285223064684be8021c20c9b313cd6b25039c39121a0f6a6702396f","download_count":1,"created_at":"2026-11-30T00:35:23Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469223,"node_id":"RA_kwDOUfQ3Us4wTsdn","name":"install.ps1.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:3478342c17a204f9a1f49f944952ce8a9bf9aff86a95a9edc97810fb913bf4a6","download_count":1,"created_at":"2026-11-30T00:35:23Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469220,"node_id":"RA_kwDOUfQ3Us4wTsdk","name":"install.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:78696c97feda20fb71934370028a0071bd8ee8eb9a74290b9d444d83af165f29","download_count":1,"created_at":"2026-11-30T00:35:23Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469222,"node_id":"RA_kwDOUfQ3Us4wTsdm","name":"installers.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10860,"digest":"sha256:fe0e289f11ebe4b138abea1b013bad90068fe9d6e23a4cddd3f5912dffa00fd2","download_count":2,"created_at":"2026-11-30T00:35:23Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469335,"node_id":"RA_kwDOUfQ3Us4wTsfX","name":"rustelup","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":12887,"digest":"sha256:d92ba71c7e019aa9bf7d12f828e09ebc630a041fd95cac7499895aa38c9f2876","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469341,"node_id":"RA_kwDOUfQ3Us4wTsfd","name":"rustelup.ps1","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-powershell","state":"uploaded","size":12034,"digest":"sha256:d1404697b45c2c207a1f1bcb98f8c0e9a23171fec10bbc81d779cef10f0d3e73","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:27Z"},{"id":810469343,"node_id":"RA_kwDOUfQ3Us4wTsff","name":"rustelup.ps1.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:e8ce128ed3ffb2cb254a73e81f0e30629c7d93aa3796d302ce2b922741bea692","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:27Z"},{"id":810469350,"node_id":"RA_kwDOUfQ3Us4wTsfm","name":"rustelup.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:1f344cb28b5a6278e7f7a3b23efad94f979f240103f89209756929a55c4123c1","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:27Z"},{"id":810469250,"node_id":"RA_kwDOUfQ3Us4wTseC","name":"rustel_v0.1.11_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":21168429,"digest":"sha256:f881c563ae858710819ba5f218415d781e6316d7429a9b7f8e355a74a8c78797","download_count":3,"created_at":"2026-11-30T00:35:24Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469258,"node_id":"RA_kwDOUfQ3Us4wTseK","name":"rustel_v0.1.11_darwin_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:3ad270392a831ca93745bc0a455e8c20d6e705d45f232fca59645e827580fc44","download_count":2,"created_at":"2026-11-30T00:35:24Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469257,"node_id":"RA_kwDOUfQ3Us4wTseJ","name":"rustel_v0.1.11_darwin_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10315,"digest":"sha256:cf007130b6b36c24dceb8adaaba1b00dae1b2702779ad9e72761d05069c798e3","download_count":2,"created_at":"2026-11-30T00:35:24Z","updated_at":"2026-11-30T00:35:24Z"},{"id":810469261,"node_id":"RA_kwDOUfQ3Us4wTseN","name":"rustel_v0.1.11_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18898169,"digest":"sha256:50acec537d5b02dce0cd358a770941fa6604b63a6e4625de939e912e409bf672","download_count":4,"created_at":"2026-11-30T00:35:24Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469272,"node_id":"RA_kwDOUfQ3Us4wTseY","name":"rustel_v0.1.11_darwin_arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:4b860705944fc22a04c7e6a8a0177aef1e64968560f1273dc119fce1e25b23f4","download_count":3,"created_at":"2026-11-30T00:35:24Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469285,"node_id":"RA_kwDOUfQ3Us4wTsel","name":"rustel_v0.1.11_darwin_arm64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10323,"digest":"sha256:8faa96e11cedba3afd625aa411a17d6d2941df5e7b61c7cae0dddd37f184748b","download_count":2,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469287,"node_id":"RA_kwDOUfQ3Us4wTsen","name":"rustel_v0.1.11_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23558807,"digest":"sha256:36e3583164ad92eacaeb7fbf808123a9d830a16651e0c7fbd15e2bc249c5bdb0","download_count":13,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469297,"node_id":"RA_kwDOUfQ3Us4wTsex","name":"rustel_v0.1.11_linux_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:dfb988d6391b0cd9eb4b62545525705cd66070ba5a9235bb3a66cca911e8a96d","download_count":7,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469303,"node_id":"RA_kwDOUfQ3Us4wTse3","name":"rustel_v0.1.11_linux_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10366,"digest":"sha256:01cee644a5491a82e6a60d2463e62f6c722e4853d3b6c0108d9ca15bd0a6b0ff","download_count":3,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:25Z"},{"id":810469309,"node_id":"RA_kwDOUfQ3Us4wTse9","name":"rustel_v0.1.11_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22182781,"digest":"sha256:f8ffe364e22dde9c93941ddbe85f6c7601a78153e3f1525850d07d062fc9b293","download_count":6,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469316,"node_id":"RA_kwDOUfQ3Us4wTsfE","name":"rustel_v0.1.11_linux_arm64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:350f273b7665ff0d38ad8f16d79211dfde364b838135072b2a6441b1a2e116e2","download_count":2,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469318,"node_id":"RA_kwDOUfQ3Us4wTsfG","name":"rustel_v0.1.11_linux_arm64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10417,"digest":"sha256:056335cc630853d9e4234c5e11b9a3dd5d4b983b4c806ea8f6d80f2bce1a9342","download_count":2,"created_at":"2026-11-30T00:35:25Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469320,"node_id":"RA_kwDOUfQ3Us4wTsfI","name":"rustel_v0.1.11_win32_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22978290,"digest":"sha256:d2117ffdeb2bd760929137c611ce203926ebd50ba8ac7830d44dc575ea57389d","download_count":4,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469329,"node_id":"RA_kwDOUfQ3Us4wTsfR","name":"rustel_v0.1.11_win32_amd64.tar.gz.sha256","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:7749fb51f6d4fb766c8341ef3f105c1b1ff0c9ab23790313446e3decde761ebc","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:26Z"},{"id":810469331,"node_id":"RA_kwDOUfQ3Us4wTsfT","name":"rustel_v0.1.11_win32_amd64.tar.gz.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10406,"digest":"sha256:b6e4e84d38d882e72a15deee32d7ba355ad61f3449e41abd6a3b557a1ccf792d","download_count":2,"created_at":"2026-11-30T00:35:26Z","updated_at":"2026-11-30T00:35:26Z"}],"body":"## v0.1.11\n\n- Faster audio DSP rendering, reverb impulse generation, and filter/supersaw paths with lower memory use (~8 MiB less RAM).\n- Studio **Edit ▸ Copy with prebakes** (and bindable `copy-with-prebakes` action) copies the active score with only the built-in extensions, global prebakes, and local prebakes it uses inlined for sharing.\n- Added top-level `each(transform)` to apply a transform to every lane before stacking and running `all()`.\n- Unknown sound and bank lint errors suggest the closest known name (`did you mean ...?`). Fuzzy search matches mid-name queries (3+ letters), and scale search ranks by scale name rather than tonic.\n- Fixed: live knobs stay live on patterns ending with inline visualizers (`._pianoroll()`, `._scope()`), during rapid multi-knob drags and quantised launch countdowns, and across sibling VST/VSTi parameters; removed the `\"not live\"` text label in favour of the dashed rail.\n\n"}
