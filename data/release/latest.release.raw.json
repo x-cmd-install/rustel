@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5028,
       "digest": "sha256:a0bcea8a8b60409fe9053343034ad3e326a76d6cbf99edd42c892e1d3f903078",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-12-01T12:03:47Z",
       "updated_at": "2026-12-01T12:03:47Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/install"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 12887,
       "digest": "sha256:d92ba71c7e019aa9bf7d12f828e09ebc630a041fd95cac7499895aa38c9f2876",
-      "download_count": 1,
+      "download_count": 11,
       "created_at": "2026-12-01T12:03:50Z",
       "updated_at": "2026-12-01T12:03:50Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustelup"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 12034,
       "digest": "sha256:d1404697b45c2c207a1f1bcb98f8c0e9a23171fec10bbc81d779cef10f0d3e73",
-      "download_count": 0,
+      "download_count": 2,
       "created_at": "2026-12-01T12:03:51Z",
       "updated_at": "2026-12-01T12:03:51Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustelup.ps1"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e8ce128ed3ffb2cb254a73e81f0e30629c7d93aa3796d302ce2b922741bea692",
-      "download_count": 0,
+      "download_count": 2,
       "created_at": "2026-12-01T12:03:51Z",
       "updated_at": "2026-12-01T12:03:51Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustelup.ps1.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1f344cb28b5a6278e7f7a3b23efad94f979f240103f89209756929a55c4123c1",
-      "download_count": 1,
+      "download_count": 11,
       "created_at": "2026-12-01T12:03:51Z",
       "updated_at": "2026-12-01T12:03:51Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustelup.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 21633288,
       "digest": "sha256:6385aeb80589dfe6697c0206abdd59df5984355450d4d758d6a3eff66d42284c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T12:03:47Z",
       "updated_at": "2026-12-01T12:03:49Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_darwin_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 19290720,
       "digest": "sha256:f175df3c449e00cb54c17411058c4b5aaf540f0745590bcd257c08a0d2aaec7b",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-01T12:03:48Z",
       "updated_at": "2026-12-01T12:03:49Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_darwin_arm64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:5d6766d4d3b19cfa66f81452b1365b6f5e13f48bc9063fe603e752e290dca251",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-01T12:03:48Z",
       "updated_at": "2026-12-01T12:03:48Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_darwin_arm64.tar.gz.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 24006928,
       "digest": "sha256:d46a40112c462b7f7eb1a5b7bfc15b95c83da492271cfab27ca17e7ab869719d",
-      "download_count": 2,
+      "download_count": 26,
       "created_at": "2026-12-01T12:03:48Z",
       "updated_at": "2026-12-01T12:03:50Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_linux_amd64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:b1f6a1526bfd41942ddcbc96c06bab7e7ea80d50383755f03613d07a60a72757",
-      "download_count": 2,
+      "download_count": 16,
       "created_at": "2026-12-01T12:03:49Z",
       "updated_at": "2026-12-01T12:03:49Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_linux_amd64.tar.gz.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 10499,
       "digest": "sha256:24dfec8c0e5029401c9ba322964399a89f8124517256618447be36dc4a17ea29",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-01T12:03:49Z",
       "updated_at": "2026-12-01T12:03:49Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_linux_amd64.tar.gz.sigstore.json"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 22601989,
       "digest": "sha256:5fec48196c8a41cedf3ee67dc893307f91750cd42f0b0b7442e58de3bd8540ab",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-01T12:03:49Z",
       "updated_at": "2026-12-01T12:03:50Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_linux_arm64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 23436083,
       "digest": "sha256:31278662c11fc57ec25a5a42f39875ff8beb5953e7fbd6617351d976993317bd",
-      "download_count": 1,
+      "download_count": 5,
       "created_at": "2026-12-01T12:03:49Z",
       "updated_at": "2026-12-01T12:03:51Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_win32_amd64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1100ba88b5ae0b69c22021b66acdb9ab08ec2c35fe32d1f7ec94d02f860260fd",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-01T12:03:50Z",
       "updated_at": "2026-12-01T12:03:50Z",
       "browser_download_url": "https://github.com/tzfm/rustel/releases/download/v0.1.12/rustel_v0.1.12_win32_amd64.tar.gz.sha256"
