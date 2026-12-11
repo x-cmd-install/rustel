@@ -14,13 +14,13 @@ x install rustel
 
 ## Code insight
 
-Total: **757,229** lines of code across **1024** files in the top 5 languages.
+Total: **766,320** lines of code across **1036** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 744,724 | 32,140 | 41,816 | 955 |
+| Rust | 753,813 | 32,352 | 42,453 | 967 |
 | Json | 10,560 | 0 | 0 | 33 |
-| Toml | 877 | 299 | 132 | 32 |
+| Toml | 879 | 301 | 132 | 32 |
 | PowerShell | 560 | 22 | 53 | 2 |
 | Bash | 443 | 35 | 40 | 2 |
 
@@ -38,22 +38,22 @@ Total: **757,229** lines of code across **1024** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 182 · **Forks**: 16 · **Open issues**: 73 · **Contributors**: 8
+- **Stars**: 182 · **Forks**: 16 · **Open issues**: 76 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 377 · **Open PRs**: 1 · **Closed issues**: 66 · **Open issues**: 7 · **Commits**: 386
+- **Releases**: 13 · **Merged PRs**: 379 · **Open PRs**: 3 · **Closed issues**: 67 · **Open issues**: 9 · **Commits**: 388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 224 | 1 | 40 | 7 | 230 |
-| last60d | 2026-10-11 | 11 | 343 | 1 | 58 | 7 | 341 |
-| 90d | 2026-09-11 | 13 | 376 | 1 | 66 | 7 | 386 |
-| last180d | 2026-06-13 | 13 | 376 | 1 | 66 | 7 | 386 |
-| 360d | 2025-12-15 | 13 | 376 | 1 | 66 | 7 | 386 |
-| last720d | 2024-12-20 | 13 | 376 | 1 | 66 | 7 | 386 |
+| 30d | 2026-11-11 | 6 | 225 | 3 | 41 | 9 | 232 |
+| last60d | 2026-10-12 | 11 | 340 | 3 | 59 | 9 | 343 |
+| 90d | 2026-09-12 | 13 | 378 | 3 | 67 | 9 | 388 |
+| last180d | 2026-06-14 | 13 | 378 | 3 | 67 | 9 | 388 |
+| 360d | 2025-12-16 | 13 | 378 | 3 | 67 | 9 | 388 |
+| last720d | 2024-12-21 | 13 | 378 | 3 | 67 | 9 | 388 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:24:09Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:07:50Z._
