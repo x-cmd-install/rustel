@@ -42,18 +42,18 @@ Total: **766,670** lines of code across **1036** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 381 · **Open PRs**: 2 · **Closed issues**: 68 · **Open issues**: 9 · **Commits**: 390
+- **Releases**: 13 · **Merged PRs**: 381 · **Open PRs**: 3 · **Closed issues**: 68 · **Open issues**: 9 · **Commits**: 390
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 6 | 221 | 2 | 42 | 9 | 206 |
-| last60d | 2026-10-16 | 10 | 319 | 2 | 51 | 9 | 311 |
-| 90d | 2026-09-16 | 13 | 380 | 2 | 68 | 9 | 390 |
-| last180d | 2026-06-18 | 13 | 380 | 2 | 68 | 9 | 390 |
-| 360d | 2025-12-20 | 13 | 380 | 2 | 68 | 9 | 390 |
-| last720d | 2024-12-25 | 13 | 380 | 2 | 68 | 9 | 390 |
+| 30d | 2026-11-16 | 6 | 220 | 3 | 42 | 9 | 206 |
+| last60d | 2026-10-17 | 9 | 314 | 3 | 51 | 9 | 311 |
+| 90d | 2026-09-17 | 13 | 380 | 3 | 68 | 9 | 390 |
+| last180d | 2026-06-19 | 13 | 380 | 3 | 68 | 9 | 390 |
+| 360d | 2025-12-21 | 13 | 380 | 3 | 68 | 9 | 390 |
+| last720d | 2024-12-26 | 13 | 380 | 3 | 68 | 9 | 390 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:29:08Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:08:09Z._
