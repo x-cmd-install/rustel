@@ -14,11 +14,11 @@ x install rustel
 
 ## Code insight
 
-Total: **767,105** lines of code across **1036** files in the top 5 languages.
+Total: **774,746** lines of code across **1036** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 754,597 | 32,373 | 42,504 | 967 |
+| Rust | 762,238 | 32,484 | 42,742 | 967 |
 | Json | 10,560 | 0 | 0 | 33 |
 | Toml | 880 | 302 | 132 | 32 |
 | PowerShell | 560 | 22 | 53 | 2 |
@@ -33,27 +33,27 @@ Total: **767,105** lines of code across **1036** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.13` (2026-12-03)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-19
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 193 · **Forks**: 16 · **Open issues**: 79 · **Contributors**: 8
+- **Stars**: 196 · **Forks**: 16 · **Open issues**: 79 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 382 · **Open PRs**: 3 · **Closed issues**: 68 · **Open issues**: 11 · **Commits**: 391
+- **Releases**: 13 · **Merged PRs**: 401 · **Open PRs**: 7 · **Closed issues**: 68 · **Open issues**: 11 · **Commits**: 410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 5 | 213 | 3 | 39 | 11 | 207 |
-| last60d | 2026-10-19 | 8 | 306 | 3 | 49 | 11 | 312 |
-| 90d | 2026-09-19 | 13 | 381 | 3 | 68 | 11 | 391 |
-| last180d | 2026-06-21 | 13 | 381 | 3 | 68 | 11 | 391 |
-| 360d | 2025-12-23 | 13 | 381 | 3 | 68 | 11 | 391 |
-| last720d | 2024-12-28 | 13 | 381 | 3 | 68 | 11 | 391 |
+| 30d | 2026-11-19 | 5 | 218 | 7 | 36 | 11 | 226 |
+| last60d | 2026-10-20 | 7 | 318 | 7 | 48 | 11 | 331 |
+| 90d | 2026-09-20 | 13 | 400 | 7 | 68 | 11 | 410 |
+| last180d | 2026-06-22 | 13 | 400 | 7 | 68 | 11 | 410 |
+| 360d | 2025-12-24 | 13 | 400 | 7 | 68 | 11 | 410 |
+| last720d | 2024-12-29 | 13 | 400 | 7 | 68 | 11 | 410 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:26:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:08:28Z._
