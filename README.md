@@ -38,7 +38,7 @@ Total: **784,678** lines of code across **1049** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 205 · **Forks**: 17 · **Open issues**: 79 · **Contributors**: 8
+- **Stars**: 207 · **Forks**: 18 · **Open issues**: 79 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **784,678** lines of code across **1049** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 5 | 173 | 1 | 32 | 9 | 155 |
-| last60d | 2026-10-25 | 7 | 330 | 1 | 45 | 9 | 333 |
-| 90d | 2026-09-25 | 13 | 443 | 1 | 70 | 9 | 453 |
-| last180d | 2026-06-27 | 13 | 443 | 1 | 70 | 9 | 453 |
-| 360d | 2025-12-29 | 13 | 443 | 1 | 70 | 9 | 453 |
-| last720d | 2025-01-03 | 13 | 443 | 1 | 70 | 9 | 453 |
+| 30d | 2026-11-25 | 5 | 152 | 1 | 32 | 9 | 155 |
+| last60d | 2026-10-26 | 7 | 325 | 1 | 45 | 9 | 333 |
+| 90d | 2026-09-26 | 13 | 443 | 1 | 70 | 9 | 453 |
+| last180d | 2026-06-28 | 13 | 443 | 1 | 70 | 9 | 453 |
+| 360d | 2025-12-30 | 13 | 443 | 1 | 70 | 9 | 453 |
+| last720d | 2025-01-04 | 13 | 443 | 1 | 70 | 9 | 453 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:10:42Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:48Z._
