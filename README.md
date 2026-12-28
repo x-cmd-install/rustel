@@ -33,27 +33,27 @@ Total: **784,678** lines of code across **1049** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.14` (2026-12-25)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 207 · **Forks**: 18 · **Open issues**: 79 · **Contributors**: 8
+- **Stars**: 209 · **Forks**: 18 · **Open issues**: 79 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 445 · **Open PRs**: 1 · **Closed issues**: 70 · **Open issues**: 9 · **Commits**: 454
+- **Releases**: 14 · **Merged PRs**: 446 · **Open PRs**: 1 · **Closed issues**: 71 · **Open issues**: 8 · **Commits**: 455
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 5 | 144 | 1 | 29 | 9 | 156 |
-| last60d | 2026-10-28 | 8 | 316 | 1 | 45 | 9 | 334 |
-| 90d | 2026-09-28 | 14 | 444 | 1 | 70 | 9 | 454 |
-| last180d | 2026-06-30 | 14 | 444 | 1 | 70 | 9 | 454 |
-| 360d | 2026-01-01 | 14 | 444 | 1 | 70 | 9 | 454 |
-| last720d | 2025-01-06 | 14 | 444 | 1 | 70 | 9 | 454 |
+| 30d | 2026-11-28 | 5 | 142 | 1 | 29 | 8 | 110 |
+| last60d | 2026-10-29 | 8 | 314 | 1 | 46 | 8 | 322 |
+| 90d | 2026-09-29 | 14 | 445 | 1 | 71 | 8 | 455 |
+| last180d | 2026-07-01 | 14 | 445 | 1 | 71 | 8 | 455 |
+| 360d | 2026-01-02 | 14 | 445 | 1 | 71 | 8 | 455 |
+| last720d | 2025-01-07 | 14 | 445 | 1 | 71 | 8 | 455 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:43:03Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:30:35Z._
