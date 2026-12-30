@@ -14,12 +14,12 @@ x install rustel
 
 ## Code insight
 
-Total: **784,678** lines of code across **1049** files in the top 5 languages.
+Total: **791,296** lines of code across **1057** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 772,166 | 35,170 | 43,627 | 980 |
-| Json | 10,563 | 0 | 0 | 33 |
+| Rust | 778,714 | 35,239 | 43,982 | 988 |
+| Json | 10,633 | 0 | 0 | 33 |
 | Toml | 881 | 302 | 132 | 32 |
 | PowerShell | 560 | 22 | 53 | 2 |
 | Bash | 443 | 35 | 40 | 2 |
@@ -33,27 +33,27 @@ Total: **784,678** lines of code across **1049** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.1.14` (2026-12-25)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-30
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 210 · **Forks**: 18 · **Open issues**: 79 · **Contributors**: 8
+- **Stars**: 212 · **Forks**: 18 · **Open issues**: 79 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 446 · **Open PRs**: 1 · **Closed issues**: 71 · **Open issues**: 8 · **Commits**: 455
+- **Releases**: 14 · **Merged PRs**: 450 · **Open PRs**: 1 · **Closed issues**: 71 · **Open issues**: 8 · **Commits**: 459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 136 | 1 | 26 | 8 | 110 |
-| last60d | 2026-10-30 | 7 | 312 | 1 | 46 | 8 | 322 |
-| 90d | 2026-09-30 | 14 | 445 | 1 | 71 | 8 | 455 |
-| last180d | 2026-07-02 | 14 | 445 | 1 | 71 | 8 | 455 |
-| 360d | 2026-01-03 | 14 | 445 | 1 | 71 | 8 | 455 |
-| last720d | 2025-01-08 | 14 | 445 | 1 | 71 | 8 | 455 |
+| 30d | 2026-11-30 | 4 | 137 | 1 | 26 | 8 | 114 |
+| last60d | 2026-10-31 | 7 | 315 | 1 | 46 | 8 | 326 |
+| 90d | 2026-10-01 | 14 | 449 | 1 | 71 | 8 | 459 |
+| last180d | 2026-07-03 | 14 | 449 | 1 | 71 | 8 | 459 |
+| 360d | 2026-01-04 | 14 | 449 | 1 | 71 | 8 | 459 |
+| last720d | 2025-01-09 | 14 | 449 | 1 | 71 | 8 | 459 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:43:23Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:25:29Z._
