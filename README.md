@@ -14,11 +14,11 @@ x install rustel
 
 ## Code insight
 
-Total: **793,316** lines of code across **1062** files in the top 5 languages.
+Total: **793,341** lines of code across **1062** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 780,733 | 35,257 | 44,098 | 993 |
+| Rust | 780,758 | 35,258 | 44,100 | 993 |
 | Json | 10,633 | 0 | 0 | 33 |
 | Toml | 882 | 302 | 132 | 32 |
 | PowerShell | 560 | 22 | 53 | 2 |
@@ -38,22 +38,22 @@ Total: **793,316** lines of code across **1062** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 213 · **Forks**: 19 · **Open issues**: 80 · **Contributors**: 8
+- **Stars**: 215 · **Forks**: 19 · **Open issues**: 81 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 452 · **Open PRs**: 2 · **Closed issues**: 72 · **Open issues**: 8 · **Commits**: 461
+- **Releases**: 14 · **Merged PRs**: 453 · **Open PRs**: 1 · **Closed issues**: 72 · **Open issues**: 9 · **Commits**: 462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 122 | 2 | 21 | 8 | 116 |
-| last60d | 2026-11-01 | 7 | 316 | 2 | 47 | 8 | 328 |
-| 90d | 2026-10-02 | 14 | 451 | 2 | 72 | 8 | 461 |
-| last180d | 2026-07-04 | 14 | 451 | 2 | 72 | 8 | 461 |
-| 360d | 2026-01-05 | 14 | 451 | 2 | 72 | 8 | 461 |
-| last720d | 2025-01-10 | 14 | 451 | 2 | 72 | 8 | 461 |
+| 30d | 2026-12-02 | 2 | 122 | 1 | 21 | 9 | 117 |
+| last60d | 2026-11-02 | 7 | 317 | 1 | 46 | 9 | 329 |
+| 90d | 2026-10-03 | 14 | 452 | 1 | 72 | 9 | 462 |
+| last180d | 2026-07-05 | 14 | 452 | 1 | 72 | 9 | 462 |
+| 360d | 2026-01-06 | 14 | 452 | 1 | 72 | 9 | 462 |
+| last720d | 2025-01-11 | 14 | 452 | 1 | 72 | 9 | 462 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for rustel lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:36:34Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:29Z._
